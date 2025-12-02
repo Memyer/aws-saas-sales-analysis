@@ -218,17 +218,6 @@ Notebook includes:
 
 ---
 
-## 👤 Author
-
-**[Your Name]**  
-Data Science Student | Capstone Project 2024
-
-📧 Email: your.email@example.com  
-🔗 LinkedIn: [Your LinkedIn Profile]  
-💼 Portfolio: [Your Portfolio Website]
-
----
-
 ## 📝 License
 
 This project is created for educational purposes as part of a Data Science bootcamp capstone project.  
@@ -242,17 +231,6 @@ Dataset is synthetic/sample data provided for learning purposes.
 - 📊 Dataset providers
 - 🤝 Peer reviewers and collaborators
 - 💡 Inspired by real-world SaaS business challenges
-
----
-
-## 📞 Contact & Feedback
-
-Questions or feedback? Feel free to:
-- 🐛 Open an issue
-- 💬 Start a discussion
-- 📧 Email directly
-
----
 
 <div align="center">
 
