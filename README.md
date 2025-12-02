@@ -93,11 +93,6 @@ Discount vs Sales:  -0.03  (hampir tidak berpengaruh)
 ├── 📓 Analysis-aws.ipynb          # Main analysis notebook (lengkap dengan visualisasi)
 ├── 📊 SaaS-Sales.csv              # Dataset (9,994 transaksi)
 ├── 📖 README.md                   # Project documentation
-│
-└── 📂 (Supporting Files - Optional)
-    ├── generate_visualizations.py
-    ├── create_presentation.py
-    └── presentation_images/
 ```
 
 ---
